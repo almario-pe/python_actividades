@@ -1,0 +1,36 @@
+real promedio, a, b, c
+
+inicio
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "dame el primer numero:"
+lea a
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "dame el segundo numero:"
+lea b
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "dame el tercero numero:"
+lea c
+
+llamar nueva_linea
+llamar nueva_linea
+
+promedio <- (a+b+c) / 3
+
+escriba "el promedio es:",promedio
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin
+
+
+

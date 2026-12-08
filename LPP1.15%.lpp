@@ -1,0 +1,20 @@
+real valor, incremento
+inicio
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "dame valor:"
+lea valor
+
+llamar nueva_linea
+llamar nueva_linea
+
+incremento <- (valor * 0.15) + valor
+
+escriba "el valor incrementado al 15% es:",incremento,"%"
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin

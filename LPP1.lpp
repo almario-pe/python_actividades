@@ -1,0 +1,22 @@
+real metros, centimetros, decimetros
+inicio 
+
+escriba "deme metros:"
+lea metros
+
+llamar nueva_linea
+llamar nueva_linea
+
+centimetros <- (metros * 100)/ 1
+escriba "en centimetros son :",centimetros,"cm"
+
+llamar nueva_linea
+llamar nueva_linea
+
+decimetros <- metros * 10.0
+escriba "en decimetros son:",decimetros,"dm"
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin

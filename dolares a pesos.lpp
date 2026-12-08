@@ -1,0 +1,20 @@
+real dolares, pesos
+
+inicio
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "deme la cantidad:"
+lea dolares
+
+llamar nueva_linea
+llamar nueva_linea
+
+pesos <- dolares * 3490.52
+escriba "en pesos son:",pesos,".cop"
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin

@@ -1,0 +1,21 @@
+real celsius, fahrenheit
+
+inicio
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "deme los grados celsius:"
+lea celsius
+
+llamar nueva_linea
+llamar nueva_linea
+
+fahrenheit <- (celsius * (9/5)) + 32
+
+escriba "en grados fahrenheit son:",fahrenheit,"°F"
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin

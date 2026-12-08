@@ -1,0 +1,21 @@
+real descuento, valor
+
+inicio
+
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "dame el valor:"
+lea valor
+
+llamar nueva_linea
+llamar nueva_linea
+
+descuento <- valor - (valor * 0.17)
+
+escriba "el descuento es de:",descuento,"%"
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin

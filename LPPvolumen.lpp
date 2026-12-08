@@ -1,0 +1,23 @@
+real volumen, altura, radio
+
+inicio
+ escriba "deme radio:"
+ lea radio
+  
+llamar nueva_linea
+llamar nueva_linea
+
+escriba "deme altura:"
+lea altura
+
+llamar nueva_linea
+llamar nueva_linea
+
+volumen <- 3.1416 * altura * radio^2
+
+escriba "el volumen es:",volumen
+
+llamar nueva_linea
+llamar nueva_linea
+
+fin
